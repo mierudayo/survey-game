@@ -5,7 +5,7 @@ defineProps({
   props: {
     type: Object,
     default: null
-  }
+  },
 })
 
 const formStore = useFormStore()
